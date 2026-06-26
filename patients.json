@@ -1,0 +1,91 @@
+{
+    "P001": {
+        "name": "ali",
+        "city": "string",
+        "age": 1,
+        "gender": "Male",
+        "height": 7.0,
+        "weight": 399.99,
+        "bmi": 8.16,
+        "verdict": "Underweight"
+    },
+    "P002": {
+        "name": "Ravi Mehta",
+        "city": "Mumbai",
+        "age": 35,
+        "gender": "male",
+        "height": 1.75,
+        "weight": 85.0,
+        "bmi": 27.76,
+        "verdict": "Overweight"
+    },
+    "P003": {
+        "name": "Sneha Kulkarni",
+        "city": "Pune",
+        "age": 22,
+        "gender": "female",
+        "height": 1.6,
+        "weight": 45.0,
+        "bmi": 17.58,
+        "verdict": "Underweight"
+    },
+    "P004": {
+        "name": "Arjun Verma",
+        "city": "Bangalore",
+        "age": 40,
+        "gender": "male",
+        "height": 1.8,
+        "weight": 95.0,
+        "bmi": 29.32,
+        "verdict": "Overweight"
+    },
+    "P005": {
+        "name": "Neha Sinha",
+        "city": "Kolkata",
+        "age": 30,
+        "gender": "female",
+        "height": 1.55,
+        "weight": 75.0,
+        "bmi": 31.22,
+        "verdict": "Obese"
+    },
+    "P007": {
+        "name": "Hamza",
+        "city": "New York",
+        "age": 30,
+        "gender": "Male",
+        "height": 1.75,
+        "weight": 70.5,
+        "bmi": 23.02,
+        "verdict": "Normal"
+    },
+    "p009": {
+        "name": "gul",
+        "city": "Sahiwal",
+        "age": 43,
+        "gender": "Male",
+        "height": 22.99,
+        "weight": 23.0,
+        "bmi": 0.04,
+        "verdict": "Underweight"
+    },
+    "p008": {
+        "name": "qasim",
+        "city": "Sahiwal",
+        "age": 21,
+        "gender": "Male",
+        "height": 1.8,
+        "weight": 78.0,
+        "bmi": 24.07,
+        "verdict": "Normal"
+    },
+    "p010": {
+        "name": "ali",
+        "city": "lahore",
+        "age": 23,
+        "gender": "Male",
+        "height": 23.0,
+        "weight": 21.0,
+        "bmi": 0.04,
+        "verdict": "Underweight"
+    }

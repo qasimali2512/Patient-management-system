@@ -1,0 +1,12 @@
+{
+  "name": "patient-management-system",
+  "private": true,
+  "scripts": {
+    "backend": "python -m uvicorn patient:app --reload",
+    "frontend": "cd patient-frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
