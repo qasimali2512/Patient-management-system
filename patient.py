@@ -91,11 +91,10 @@ def save_data(data):
         json.dump(data, f, indent=4)
 
 
-@app.get("/")
+@app.api_route("/", methods=["GET", "HEAD"])
 def hello():
     return {"message": "Patient Management System API"}
-
-
+    
 @app.get("/about")
 def about():
     return {"message": "Fully manage your patient records"}
